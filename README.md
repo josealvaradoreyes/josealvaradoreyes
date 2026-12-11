@@ -20,5 +20,5 @@ Looking for an **internship or entry-level role in Data Analysis, Data Engineeri
 
 | Project | What it shows | Stack |
 |---|---|---|
-| [Sleep Health Data Warehouse](https://github.com/josealvaradoreyes/sleep-health-data-warehouse) | Star schema, SSAS cube and analysis of how sleep relates to stress, BMI and occupation | SQL Server · SSAS · Excel |
+| [Sleep Health Analytics](https://github.com/josealvaradoreyes/sleep-health-data-warehouse) | UMAP + K-Means clustering, star schema with ETL, SSAS cube and Excel analysis of sleep, stress and health | Python · KNIME · SQL Server · SSAS |
 | [Hospital Patient Management](https://github.com/josealvaradoreyes/hospital-patient-management-java) | Binary search tree, priority queue and graph + BFS implemented from scratch | Java · OOP |
