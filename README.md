@@ -11,14 +11,15 @@ Looking for an **internship or entry-level role in Data Analysis, Data Engineeri
 
 ## 🧰 Tech stack
 
-- **Data:** SQL (joins, CTEs, window functions) · SQL Server · MySQL · SSAS / OLAP cubes · Dimensional modeling · KNIME
+- **Data:** SQL (joins, CTEs, window functions) · SQL Server · MySQL · Relational modeling (3NF) · SSAS / OLAP cubes · Dimensional modeling · KNIME
 - **Programming:** Python · Java · Bash
 - **BI & Cloud:** Power BI (in training) · Excel PivotTables · Google Cloud Platform (in training)
-- **Tools:** Git · Linux (Ubuntu) · Visual Studio · NetBeans
+- **Tools:** Git · Linux (Ubuntu) · Visual Studio · NetBeans · MySQL Workbench
 
 ## 📌 Featured projects
 
 | Project | What it shows | Stack |
 |---|---|---|
 | [Sleep Health Analytics](https://github.com/josealvaradoreyes/sleep-health-data-warehouse) | UMAP + K-Means clustering, star schema with ETL, SSAS cube and Excel analysis of sleep, stress and health | Python · KNIME · SQL Server · SSAS |
+| [Hotel Reservations Database](https://github.com/josealvaradoreyes/hotel-reservations-sql) | 26-table relational model in 3NF, XML/JSON reports, occupancy and RevPAR analytics, data-quality checks | MySQL · SQL Server · T-SQL |
 | [Hospital Patient Management](https://github.com/josealvaradoreyes/hospital-patient-management-java) | Binary search tree, priority queue and graph + BFS implemented from scratch | Java · OOP |
