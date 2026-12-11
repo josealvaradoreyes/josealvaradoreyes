@@ -12,7 +12,7 @@ Looking for an **internship or entry-level role in Data Analysis, Data Engineeri
 ## 🧰 Tech stack
 
 - **Data:** SQL (joins, CTEs, window functions) · SQL Server · MySQL · Relational modeling (3NF) · SSAS / OLAP cubes · Dimensional modeling · KNIME
-- **Programming:** Python · Java · C# · JavaScript · Bash
+- **Programming:** Python · Java · C# · PHP · JavaScript · Bash
 - **BI & Cloud:** Power BI (in training) · Excel PivotTables · Google Cloud Platform (in training)
 - **Web:** ASP.NET Core MVC · Entity Framework Core · HTML/CSS · Bootstrap
 - **Tools:** Git · Linux (Ubuntu) · Visual Studio · NetBeans · MySQL Workbench
@@ -23,5 +23,6 @@ Looking for an **internship or entry-level role in Data Analysis, Data Engineeri
 |---|---|---|
 | [Sleep Health Analytics](https://github.com/josealvaradoreyes/sleep-health-data-warehouse) | UMAP + K-Means clustering, star schema with ETL, SSAS cube and Excel analysis of sleep, stress and health | Python · KNIME · SQL Server · SSAS |
 | [Hotel Reservations Database](https://github.com/josealvaradoreyes/hotel-reservations-sql) | 26-table relational model in 3NF, XML/JSON reports, occupancy and RevPAR analytics, data-quality checks | MySQL · SQL Server · T-SQL |
+| [JobsCR Recruitment Platform](https://github.com/josealvaradoreyes/jobscr-recruitment-php) | Recruitment web app with roles, hiring-metrics dashboard, prepared statements, bcrypt and CSRF protection | PHP · MySQL |
 | [Customer Manager](https://github.com/josealvaradoreyes/customer-manager-aspnet) | ASP.NET Core MVC web app on SQL Server: CRUD with AJAX, XML/JSON export and dynamic XML/JSON viewers | C# · .NET 8 · EF Core · SQL Server |
 | [Hospital Patient Management](https://github.com/josealvaradoreyes/hospital-patient-management-java) | Binary search tree, priority queue and graph + BFS implemented from scratch | Java · OOP |
