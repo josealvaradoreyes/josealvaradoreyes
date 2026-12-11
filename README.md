@@ -1,6 +1,7 @@
 # Hi, I'm Jose Alvarado Reyes 👋
 
 **Information Systems Engineering student** at Universidad Internacional de las Américas (UIA) · San José, Costa Rica
+
 Looking for an **internship or entry-level role in Data Analysis, Data Engineering or Business Intelligence**.
 
 - 🗄️ I enjoy turning raw data into models people can query: star schemas, OLAP cubes and analytical SQL.
@@ -10,10 +11,10 @@ Looking for an **internship or entry-level role in Data Analysis, Data Engineeri
 
 ## 🧰 Tech stack
 
-**Data:** SQL (joins, CTEs, window functions) · SQL Server · MySQL · SSAS / OLAP cubes · Dimensional modeling · KNIME
-**Programming:** Python · Java · Bash
-**BI & Cloud:** Power BI (in training) · Excel PivotTables · Google Cloud Platform (in training)
-**Tools:** Git · Linux (Ubuntu) · Visual Studio · NetBeans
+- **Data:** SQL (joins, CTEs, window functions) · SQL Server · MySQL · SSAS / OLAP cubes · Dimensional modeling · KNIME
+- **Programming:** Python · Java · Bash
+- **BI & Cloud:** Power BI (in training) · Excel PivotTables · Google Cloud Platform (in training)
+- **Tools:** Git · Linux (Ubuntu) · Visual Studio · NetBeans
 
 ## 📌 Featured projects
 
