@@ -13,7 +13,7 @@ Looking for an **internship or entry-level role in Data Analysis, Data Engineeri
 
 - **Data:** SQL (joins, CTEs, window functions) · SQL Server · MySQL · Relational modeling (3NF) · SSAS / OLAP cubes · Dimensional modeling · KNIME
 - **Programming:** Python · Java · C# · PHP · JavaScript · Bash
-- **BI & Cloud:** Power BI (in training) · Excel PivotTables · Google Cloud Platform (in training)
+- **BI & Cloud:** Power BI (Power Query, DAX) · Excel PivotTables · Google Cloud Platform (in training)
 - **Web:** ASP.NET Core MVC · Entity Framework Core · HTML/CSS · Bootstrap
 - **Tools:** Git · Linux (Ubuntu) · Visual Studio · NetBeans · MySQL Workbench
 
@@ -21,6 +21,7 @@ Looking for an **internship or entry-level role in Data Analysis, Data Engineeri
 
 | Project | What it shows | Stack |
 |---|---|---|
+| [Costa Rica Tourism Analytics](https://github.com/josealvaradoreyes/costa-rica-tourism-analytics) | End-to-end pipeline: extracts 10 years of official tourism data from government PDFs, validates 47k values, star schema in SQL and a Power BI model with DAX | Python · SQL · Power BI |
 | [Sleep Health Analytics](https://github.com/josealvaradoreyes/sleep-health-data-warehouse) | UMAP + K-Means clustering, star schema with ETL, SSAS cube and Excel analysis of sleep, stress and health | Python · KNIME · SQL Server · SSAS |
 | [Hotel Reservations Database](https://github.com/josealvaradoreyes/hotel-reservations-sql) | 26-table relational model in 3NF, XML/JSON reports, occupancy and RevPAR analytics, data-quality checks | MySQL · SQL Server · T-SQL |
 | [JobsCR Recruitment Platform](https://github.com/josealvaradoreyes/jobscr-recruitment-php) | Recruitment web app with roles, hiring-metrics dashboard, prepared statements, bcrypt and CSRF protection | PHP · MySQL |
