@@ -11,11 +11,12 @@ Looking for an **internship or entry-level role in Data Analysis, Data Engineeri
 
 ## 🧰 Tech stack
 
-- **Data:** SQL (joins, CTEs, window functions) · SQL Server · MySQL · Relational modeling (3NF) · SSAS / OLAP cubes · Dimensional modeling · KNIME
-- **Programming:** Python · Java · C# · PHP · JavaScript · Bash
-- **BI & Cloud:** Power BI (Power Query, DAX) · Excel PivotTables · Google Cloud Platform (in training)
-- **Web:** ASP.NET Core MVC · Entity Framework Core · HTML/CSS · Bootstrap
-- **Tools:** Git · Linux (Ubuntu) · Visual Studio · NetBeans · MySQL Workbench
+- **SQL & data modeling:** SQL (joins, CTEs, window functions) · SQL Server · MySQL · SQLite · Dimensional modeling (star schema) · Relational modeling (3NF) · SSAS / OLAP cubes
+- **Python:** pandas · pdfplumber · matplotlib · pytest · Jupyter
+- **BI & analytics:** Power BI (Power Query, DAX) · Excel PivotTables · KNIME
+- **Cloud & tools:** Google Cloud Platform (in training) · Git · Linux (Ubuntu) · Bash
+
+<sub>Also worked with: Java · C# / ASP.NET Core · PHP · JavaScript · HTML/CSS</sub>
 
 ## 📌 Featured projects
 
